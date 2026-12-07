@@ -5,7 +5,7 @@ nav_id: home
 
 ## About Me
 
-I am a Ph.D. student in Computer Science and Engineering at [The Hong Kong University of Science and Technology (HKUST)](https://hkust.edu.hk/), advised by [Prof. Yangqiu Song](https://www.cse.ust.hk/~yqsong/) in the [KnowComp](https://github.com/HKUST-KnowComp) group. My research focuses on foundation models, particularly <span class="text-accent">open-ended and creative intelligence</span> and <span class="text-accent">structured memory and verifiable reasoning</span>.
+I am **Hongyu Luo** (罗宏宇, Leon), a first-year Ph.D. student in Computer Science and Engineering at [The Hong Kong University of Science and Technology (HKUST)](https://hkust.edu.hk/) in the [KnowComp](https://github.com/HKUST-KnowComp) group, advised by [Prof. Yangqiu Song](https://www.cse.ust.hk/~yqsong/). My research focuses on foundation models, particularly <span class="text-accent">open-ended and creative intelligence</span> and <span class="text-accent">structured memory and verifiable reasoning</span>.
 
 ## Education
 
