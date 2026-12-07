@@ -7,8 +7,10 @@ email: hluoay (at) connect.ust.hk
 
 # Search Engine Optimization (SEO)
 # The following information is used to improve the website traffic from search engines, e.g., Google.
-keywords: Hongyu Luo, HKUST, KnowComp, Foundation Models, Open-Ended Intelligence, Structured Memory, Verifiable Reasoning
-description: Hongyu Luo is a Ph.D. student in Computer Science and Engineering at The Hong Kong University of Science and Technology (HKUST), researching open-ended and creative intelligence, structured memory, and verifiable reasoning.
+url: https://imhongyu.github.io
+baseurl: ""
+keywords: Hongyu Luo, Luo Hongyu, LUOHONGYU, 罗宏宇, Leon Luo, HKUST, KnowComp, Foundation Models, Open-Ended Intelligence, Structured Memory, Verifiable Reasoning
+description: Hongyu Luo (Luo Hongyu, 罗宏宇, Leon) is a Ph.D. student in Computer Science and Engineering at The Hong Kong University of Science and Technology (HKUST) in the KnowComp group, researching foundation models, open-ended and creative intelligence, structured memory, and verifiable reasoning.
 canonical: https://imhongyu.github.io/
 
 # Links
