@@ -1,0 +1,56 @@
+conference:
+
+  - title: "Can Language Models Imagine Without Seeing? Ekphrasis: Measuring Visual Creative Ideation in Text-Only LLMs"
+    authors: "<strong>Hongyu Luo</strong>, He Wang, Huihao Jing, Hong Ting Tsang, Yuxuan Liu, Wuganjing Song, Yauwai Yim, Chunyang Li, Yangqiu Song"
+    conference_short: "AAAI 2027"
+    conference: "AAAI Conference on Artificial Intelligence <strong>(AAAI)</strong>, 2027 (Main Track)."
+    pdf: https://arxiv.org/pdf/2608.06967
+    code: https://github.com/Imhongyu/Ekphrasis
+    image: ./assets/img/papers/ekphrasis.png
+    notes: First Author
+    selected: true
+
+  - title: "AutoSchemaKG: Autonomous Knowledge Graph Construction through Dynamic Schema Induction from Web-Scale Corpora"
+    authors: "Jiaxin Bai, Wei Fan, Qi Hu, Qing Zong, Chunyang Li, Hong Ting Tsang, <strong>Hongyu Luo</strong>, Yauwai Yim, Haoyu Huang, Xiao Zhou, Feng Qin, Tianshi Zheng, Xi Peng, Xin Yao, Huiwen Yang, Leijie Wu, Yi Ji, Gong Zhang, Renhai Chen, Yangqiu Song"
+    conference_short: "ACL 2026"
+    conference: "Annual Meeting of the Association for Computational Linguistics <strong>(ACL)</strong>, 2026 (Main)."
+    pdf: https://arxiv.org/pdf/2505.23628
+    code: https://github.com/HKUST-KnowComp/AutoSchemaKG
+    page: https://hkust-knowcomp.github.io/AutoSchemaKG/
+    image: ./assets/img/papers/autoschemakg.png
+    selected: true
+
+  - title: "SKILLREVISE: Improving LLM-Authored Agent Skills via Trace-Conditioned Skill Revision"
+    authors: "Yuxuan Liu, Zhaochen Su, Lingyun Xie, Yuhao Zhang, Qing Zong, Jiahe Guo, Zhongwei Xie, Yiyan Ji, Yauwai Yim, <strong>Hongyu Luo</strong>, Xiyu Ren, Ruan Chenyu, Haoran Li, Yangqiu Song"
+    conference_short: "EMNLP 2026"
+    conference: "Findings of the Association for Computational Linguistics: <strong>EMNLP</strong>, 2026."
+    pdf: https://arxiv.org/pdf/2606.01139
+    code: https://github.com/HKUST-KnowComp/skillrevise
+    image: ./assets/img/papers/skillrevise.png
+
+  - title: "Isolation as a First-Class Principle for LLM-Agent System Safety: Concepts, Taxonomy, Challenges and Future Directions"
+    authors: "Huihao Jing, Wenbin Hu, Shaojin Chen, Haochen Shi, Sirui Zhang, Hanyu Yang, Changxuan Fan, Zhongwei Xie, <strong>Hongyu Luo</strong>, Wun Yu Chan, Wei Fan, Haoran Li, Yangqiu Song"
+    conference_short: "EMNLP 2026"
+    conference: "Findings of the Association for Computational Linguistics: <strong>EMNLP</strong>, 2026."
+    pdf: https://arxiv.org/pdf/2607.12406
+    image: ./assets/img/papers/isolation.png
+    image_tall: true
+
+preprints:
+
+  - title: "RoboTeam: Benchmarking Vision-Based Multi-Agent Control of Many Robot Arms in Real Time"
+    authors: "Changxuan Fan, Zhongwei Xie, Boyi Zhang, Shaoli Hu, Chang Xu, Xiyu Ren, Yufei Li, Qiao Xiao, Huihao Jing, Kawai Chung, Wenbin Hu, <strong>Hongyu Luo</strong>, Lingyun Xie, Yisen Gao, Chunyang Li, Haoyu Huang, Wuganjing Song, Yuxuan Liu, Chiu Yeung Tang, Fangneng Zhan, Xi Yang"
+    conference_short: "arXiv"
+    conference: "arXiv preprint arXiv:2611.22138, 2026."
+    pdf: https://arxiv.org/pdf/2611.22138
+    code: https://github.com/changxuanfan/RoboTeam
+    page: https://changxuanfan.github.io/RoboTeam/
+    image: ./assets/img/papers/roboteam.png
+
+  - title: "MASLegalBench: Benchmarking Multi-Agent Systems in Deductive Legal Reasoning"
+    authors: "Huihao Jing, Wenbin Hu, <strong>Hongyu Luo</strong>, Jianhui Yang, Wei Fan, Haoran Li, Yangqiu Song"
+    conference_short: "arXiv"
+    conference: "arXiv preprint arXiv:2509.24922, 2025."
+    pdf: https://arxiv.org/pdf/2509.24922
+    code: https://github.com/HKUST-KnowComp/MASLegalBench
+    image: ./assets/img/papers/maslegalbench.png

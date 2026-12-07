@@ -1,0 +1,555 @@
+/* Minimalist pure-white, restrained-accent editorial styling for Minimal Light */
+
+html,
+body {
+  background-color: #ffffff !important;
+  color: #333333;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  color: #1a1a1a;
+}
+
+.text-accent {
+  color: #1f2328;
+  font-weight: 600;
+}
+
+.venue-highlight {
+  color: #9e2a2b;
+  font-weight: 600;
+}
+
+@media (min-width: 1080px) {
+  .wrapper {
+    width: 1060px;
+  }
+
+  section {
+    width: 750px;
+  }
+}
+
+/* ---------------------------------------------------------------------------
+ * Top Navigation
+ * --------------------------------------------------------------------------- */
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.6rem;
+  margin-bottom: 1.8rem;
+  padding-bottom: 0.65rem;
+  border-bottom: 1px solid #eaeaea;
+}
+
+.site-nav a {
+  position: relative;
+  font-size: 0.98rem;
+  font-weight: 500;
+  color: #666666;
+  padding-bottom: 0.35rem;
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+.site-nav a:hover {
+  color: #1a1a1a;
+}
+
+.site-nav a.active {
+  color: #1a1a1a;
+  font-weight: 600;
+}
+
+.site-nav a.active::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -0.7rem;
+  height: 2px;
+  background-color: #1a1a1a;
+  border-radius: 0;
+}
+
+/* ---------------------------------------------------------------------------
+ * Sidebar Portrait Avatar & Affiliation Logos
+ * --------------------------------------------------------------------------- */
+.image.avatar img {
+  width: 168px;
+  height: 168px;
+  object-fit: cover;
+  object-position: center 20%;
+  padding: 0;
+  margin: 6px 0 14px;
+  border-radius: 50%;
+}
+
+.sidebar-logos {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin: 14px 0 4px;
+}
+
+.sidebar-logo-link {
+  display: inline-flex;
+  align-items: center;
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  padding: 0;
+  transition: opacity 0.15s ease;
+}
+
+.sidebar-logo-link:hover {
+  opacity: 0.8;
+}
+
+.sidebar-logo-link img {
+  height: 30px;
+  width: auto;
+  max-width: 84px;
+  object-fit: contain;
+  display: block;
+}
+
+.sidebar-logo-link.logo-knowcomp img {
+  height: 30px;
+}
+
+/* ---------------------------------------------------------------------------
+ * Home Page: Section Headers, Research Interests, News / Timeline
+ * --------------------------------------------------------------------------- */
+.section-header-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 2px 0 12px;
+}
+
+.section-header-row h2 {
+  margin: 0;
+}
+
+.section-more-link {
+  font-size: 0.92rem;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.interest-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin: 0 0 22px;
+  padding: 0;
+  list-style: none;
+}
+
+.interest-line {
+  font-size: 0.96rem;
+  line-height: 1.55;
+}
+
+.interest-line strong {
+  color: #1f2328;
+  font-weight: 600;
+}
+
+.timeline-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 0 0 24px;
+}
+
+.timeline-item {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  line-height: 1.55;
+}
+
+.timeline-date {
+  min-width: 78px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #666666;
+  background: transparent;
+  border: none;
+  padding: 0;
+  flex-shrink: 0;
+}
+
+.timeline-body {
+  font-size: 0.96rem;
+}
+
+.more-link-wrap {
+  margin: 6px 0 12px;
+  font-size: 0.94rem;
+}
+
+/* ---------------------------------------------------------------------------
+ * Publications (large full-width showcase figures, restrained typography)
+ * --------------------------------------------------------------------------- */
+.publications {
+  margin-top: 0.75rem;
+}
+
+.publications ol.bibliography li.pub-item {
+  min-height: auto;
+  padding: 18px 0;
+  margin-bottom: 0;
+  border-bottom: 1px solid #efefef;
+}
+
+.publications ol.bibliography li.pub-item:first-child {
+  padding-top: 8px;
+}
+
+.publications ol.bibliography li.pub-item:last-child {
+  border-bottom: none;
+}
+
+.pub-header {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 4px;
+}
+
+.pub-venue-badge {
+  display: inline-block;
+  background: #1f2937;
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 2px 7px;
+  letter-spacing: 0.02em;
+  vertical-align: middle;
+  flex-shrink: 0;
+}
+
+.publications ol.bibliography li .title {
+  line-height: 1.4;
+  font-weight: 600;
+}
+
+.publications ol.bibliography li .author {
+  font-size: 0.92rem;
+  line-height: 1.48;
+  margin: 3px 0;
+}
+
+.publications ol.bibliography li .author strong {
+  color: #1f2328;
+  font-weight: 600;
+  border-bottom: 1px solid #aaaaaa;
+}
+
+.publications ol.bibliography li .periodical {
+  font-size: 0.92rem;
+  margin-bottom: 7px;
+}
+
+.publications ol.bibliography li .links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.publications ol.bibliography li .links a.btn {
+  border-radius: 0;
+  border: 1px solid #d4d4d8;
+  color: #333333;
+  padding: 1px 8px;
+  font-size: 12px;
+  background: #ffffff;
+}
+
+.publications ol.bibliography li .links a.btn:hover {
+  border-color: #1a1a1a;
+  color: #1a1a1a;
+}
+
+.publications ol.bibliography li .links .notes {
+  color: #9e2a2b;
+  font-style: normal;
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+
+.pub-figure {
+  margin-top: 12px;
+  width: 100%;
+  background: #ffffff;
+  border: 1px solid #eceef2;
+  padding: 10px;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+.pub-large-fig {
+  width: 100%;
+  height: auto;
+  max-height: 340px;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto;
+}
+
+.pub-large-fig.pub-tall-fig {
+  max-height: 720px;
+}
+
+.pub-subhead {
+  margin: 16px 0 8px;
+  font-size: 1.04rem;
+}
+
+/* ---------------------------------------------------------------------------
+ * Experience, Education & Honors Rows (pure white + hairline dividers)
+ * --------------------------------------------------------------------------- */
+.entry-list {
+  display: flex;
+  flex-direction: column;
+  margin: 0 0 24px;
+}
+
+.entry-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  padding: 14px 0;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid #efefef;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.entry-row:first-child {
+  padding-top: 6px;
+}
+
+.entry-row:last-child {
+  border-bottom: none;
+  padding-bottom: 4px;
+}
+
+.entry-row.compact {
+  align-items: center;
+  padding: 10px 0;
+}
+
+.entry-row.compact .entry-logo {
+  width: 44px;
+  min-width: 44px;
+  height: 42px;
+  margin-top: 0;
+}
+
+.entry-logo {
+  width: 92px;
+  min-width: 92px;
+  height: 48px;
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  padding: 0;
+  margin-top: 2px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.entry-logo img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.entry-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.entry-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.entry-title {
+  font-weight: 600;
+  font-size: 1rem;
+  color: #1f2328;
+}
+
+.entry-date {
+  font-size: 0.88rem;
+  color: #666666;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.entry-subtitle {
+  font-size: 0.92rem;
+  color: #555555;
+  margin-top: 4px;
+}
+
+.edu-degree-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 0.93rem;
+  color: #444444;
+  margin-top: 3px;
+}
+
+.entry-desc {
+  margin: 7px 0 0;
+  padding-left: 18px;
+  font-size: 0.93rem;
+  line-height: 1.5;
+}
+
+.entry-desc li {
+  margin-bottom: 4px;
+}
+
+.entry-desc li:last-child {
+  margin-bottom: 0;
+}
+
+/* ---------------------------------------------------------------------------
+ * Moments 2x2 Photo Gallery
+ * --------------------------------------------------------------------------- */
+.moments-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px 20px;
+  margin: 12px 0 24px;
+}
+
+.moment-item {
+  margin: 0;
+}
+
+.moment-link {
+  display: block;
+  overflow: hidden;
+  border: 1px solid #eceef2;
+  background: #ffffff;
+}
+
+.moment-img {
+  width: 100%;
+  aspect-ratio: 5 / 3;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  transition: transform 0.25s ease;
+}
+
+.moment-link:hover .moment-img {
+  transform: scale(1.02);
+}
+
+.moment-img.pos-bottom {
+  object-position: center 82%;
+}
+
+.moment-img.pos-upper {
+  object-position: center 42%;
+}
+
+.moment-img.pos-bottom-deep {
+  object-position: center 94%;
+}
+
+.moment-caption {
+  margin-top: 8px;
+}
+
+.moment-meta {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.moment-title {
+  font-weight: 600;
+  font-size: 0.94rem;
+  color: #1f2328;
+}
+
+.moment-date {
+  font-size: 0.84rem;
+  color: #666666;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.moment-desc {
+  font-size: 0.88rem;
+  color: #555555;
+  line-height: 1.45;
+  margin-top: 2px;
+}
+
+/* ---------------------------------------------------------------------------
+ * Responsive Breakpoints
+ * --------------------------------------------------------------------------- */
+@media (max-width: 600px) {
+  .image.avatar img {
+    width: 136px;
+    height: 136px;
+  }
+
+  .site-nav {
+    gap: 1rem;
+  }
+
+  .moments-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .pub-figure {
+    padding: 6px;
+  }
+
+  .pub-large-fig {
+    max-height: 240px;
+  }
+
+  .pub-large-fig.pub-tall-fig {
+    max-height: 480px;
+  }
+
+  .entry-row,
+  .timeline-item {
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .entry-header {
+    flex-wrap: wrap;
+  }
+}
